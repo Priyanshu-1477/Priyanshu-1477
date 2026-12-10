@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 218" width="720" height="218" role="img" aria-labelledby="title desc">
+  <title id="title">Task state and execution history</title>
+  <desc id="desc">One task may have several execution attempts. A task ID and attempt number together identify an attempt within the task.</desc>
+  <rect x=".5" y=".5" width="719" height="217" rx="10" fill="#131a23" stroke="#344255"/>
+  <text x="22" y="37" font-size="24" font-weight="700" font-family="DejaVu Sans, Arial, sans-serif" fill="#e6edf5">Task state and execution history</text>
+  <g stroke="#344255">
+    <rect x="22.5" y="60.5" width="226" height="120" rx="7" fill="#171f2a"/>
+    <rect x="349.5" y="60.5" width="348" height="120" rx="7" fill="#171f2a"/>
+    <path d="M23 68a7 7 0 0 1 7-7h211a7 7 0 0 1 7 7v29H23zM350 68a7 7 0 0 1 7-7h333a7 7 0 0 1 7 7v29H350z" fill="#1d2e44" stroke="none"/>
+    <path d="M23 97h225m102 0h347" fill="none"/>
+  </g>
+  <g font-family="DejaVu Sans Mono, monospace">
+    <g fill="#9cc6ff" font-size="21" font-weight="700">
+      <text x="37" y="85">tasks</text>
+      <text x="364" y="85">task_execution_attempts</text>
+    </g>
+    <g fill="#e6edf5" font-size="18">
+      <text x="37" y="129">id</text>
+      <text x="37" y="158">status</text>
+      <text x="364" y="129">task_id</text>
+      <text x="364" y="158">attempt_number</text>
+    </g>
+    <g fill="#a4b2c1" font-size="16">
+      <text x="228" y="129" text-anchor="end">PK</text>
+      <text x="681" y="129" text-anchor="end">FK</text>
+    </g>
+  </g>
+  <g fill="none" stroke="#9cc6ff" stroke-width="1.5">
+    <path d="M249 123h100m-87-6v12m87-13-13 7 13 7"/>
+  </g>
+  <text x="300" y="110" text-anchor="middle" font-size="14" font-family="DejaVu Sans, Arial, sans-serif" fill="#a4b2c1">1 to many</text>
+  <text x="22" y="203" font-size="16" font-family="DejaVu Sans, Arial, sans-serif" fill="#a4b2c1">PostgreSQL · Unique constraint on task ID and attempt number</text>
+</svg>

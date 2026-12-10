@@ -1,10 +1,21 @@
-<img src="assets/profile-header.svg" alt="Priyanshu Raj. Backend engineering, distributed systems, and Linux." width="960" />
+# Priyanshu Raj
+
+**Backend engineering · Distributed systems · Linux**
 
 **CSE @ BIT Mesra · Class of 2028 · India**
 
 **Learning through projects, from APIs to the systems behind them.**
 
 [LinkedIn](https://www.linkedin.com/in/priyanshu-raj-a5538333b/) · [Email](mailto:prmahatha@gmail.com) · [Repositories](https://github.com/Priyanshu-1477?tab=repositories)
+
+<a href="https://github.com/Priyanshu-1477/Distributed-Automations/blob/main/src/models/task.py">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/task-model-dark.svg" />
+    <img src="assets/task-model-light.svg" width="720" alt="Task state and execution history. One task can have many execution attempts. Each attempt references its task by ID. Task ID and attempt number must be unique together." />
+  </picture>
+</a>
+
+<sub>From Distributed Automation Platform · <a href="https://github.com/Priyanshu-1477/Distributed-Automations/blob/main/src/models/task.py">View the task models</a></sub>
 
 ## About
 
@@ -32,7 +43,7 @@ priyanshu:
 
 ## Current projects
 
-<h3><img src="assets/project-incident.svg" alt="Backend Incident Investigator" width="960" /></h3>
+### Backend Incident Investigator
 
 **AI-assisted backend troubleshooting** · In progress
 
@@ -46,7 +57,7 @@ The intended workflow: inspect service health, read application logs, check conf
 
 [**View repository →**](https://github.com/Priyanshu-1477/backend-incident-investigator)
 
-<h3><img src="assets/project-automation.svg" alt="Distributed Automation Platform" width="960" /></h3>
+### Distributed Automation Platform
 
 **Distributed background task execution** · Ongoing build
 
@@ -56,7 +67,7 @@ The project helps me understand worker coordination, task state, retries, and fa
 
 `FastAPI` `Celery` `Redis` `PostgreSQL` `Docker`
 
-<h3><img src="assets/project-sql.svg" alt="Text-to-SQL" width="960" /></h3>
+### Text-to-SQL
 
 **Natural-language database queries** · Exploratory project
 
@@ -66,7 +77,7 @@ Exploring how natural-language questions can become SQL queries. I'm interested 
 
 `NLP` `SQL` `LLMs` `Evaluation`
 
-<h3><img src="assets/project-kggen.svg" alt="KGGen News Pilot" width="960" /></h3>
+### KGGen News Pilot
 
 **News extraction and knowledge-graph evaluation** · Research pilot
 
