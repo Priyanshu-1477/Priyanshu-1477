@@ -1,42 +1,105 @@
-<h1><img src="assets/profile-header.svg" alt="Priyanshu Raj" width="960"></h1>
+<img src="assets/profile-header.svg" alt="Priyanshu Raj. Backend engineering, distributed systems, and Linux." width="960" />
 
-**Backend engineering · Distributed systems · Linux**  
-B.Tech in Computer Science and Engineering, BIT Mesra · Class of 2028
+**CSE @ BIT Mesra · Class of 2028 · India**
 
-I build backend services and developer tools. Lately, I’ve been working on what happens when a real-time connection drops or a background task needs to run again.
+**Learning through projects, from APIs to the systems behind them.**
 
 [LinkedIn](https://www.linkedin.com/in/priyanshu-raj-a5538333b/) · [Email](mailto:prmahatha@gmail.com) · [Repositories](https://github.com/Priyanshu-1477?tab=repositories)
 
-## Selected work
+## About
 
-### [Room Cast](https://github.com/Priyanshu-1477/room-cast)
+I'm **Priyanshu Raj**, a B.Tech CSE student at **Birla Institute of Technology, Mesra**, graduating in **2028**. I enjoy building backend applications and understanding how the systems behind them work.
 
-Multi-participant video meetings that start with an invite link. FastAPI issues short-lived tokens scoped to a room. LiveKit handles signaling, WebRTC media, and reconnection attempts.
+My projects involve **APIs, background tasks, databases, and applied AI**. I use them to learn about service communication, task execution, data persistence, and debugging.
 
-`React` · `TypeScript` · `FastAPI` · `LiveKit`
+I'm particularly interested in **backend engineering, distributed systems, Linux, networking, cybersecurity, and AI/ML**. I prefer learning by implementing something, testing it, and working through the parts I don't understand yet.
 
-### [Distributed Automation Platform](https://github.com/Priyanshu-1477/Distributed-Automations)
+<details>
+<summary>Quick profile</summary>
 
-A task execution platform with worker heartbeats, bounded retries, and an execution history. Celery workers receive jobs through Redis, while PostgreSQL holds task state and records each attempt.
+```yaml
+priyanshu:
+  education: B.Tech CSE, BIT Mesra
+  graduating: 2028
+  operating_system: Zorin OS / Linux
+  focus: backend engineering + distributed systems
+  also_interested_in: networking, cybersecurity, AI/ML
+  learning_style: build it → inspect it → understand it
+  open_to: internships + project collaborations
+```
 
-`FastAPI` · `Celery` · `Redis` · `PostgreSQL`
+</details>
 
-### [ShellRecall](https://github.com/Priyanshu-1477/ShellRecall)
+## Current projects
 
-A command-line tool for finding a command you ran days ago. It stores shell history in SQLite and lets you search by keyword, working directory, date range, or tag.
+<h3><img src="assets/project-incident.svg" alt="Backend Incident Investigator" width="960" /></h3>
 
-`Python` · `SQLite` · `Shell hooks`
+**AI-assisted backend troubleshooting** · In progress
 
-## Systems experiments
+I'm building an agent to investigate backend failures by gathering evidence and deciding what to check next.
 
-- [TCP chat server](https://github.com/Priyanshu-1477/chat_server) uses Python sockets and threads to handle concurrent clients, broadcasts, and direct messages.
-- [HTTP server from scratch](https://github.com/Priyanshu-1477/http_server) reads request lines, matches routes, and serves HTML over a TCP socket.
+The intended workflow: inspect service health, read application logs, check configuration and connectivity, explain the likely cause with evidence, propose a fix, and verify recovery after an approved action. Tool calls and their outcomes should leave a visible execution trail.
 
-## On the drawing board
+**Planned demo:** identify an incorrect database hostname in an API configuration, distinguish it from a database outage, and verify the proposed correction.
 
-- [Backend Incident Investigator](https://github.com/Priyanshu-1477/backend-incident-investigator) is a design for an agent that checks logs, configuration, and service health, then verifies recovery after an approved fix.
-- [Reverse proxy and load balancer](https://github.com/Priyanshu-1477/intelligent_reverse_proxy) is a design for least-connections routing with active health checks.
+`Python` `FastAPI` `Docker` `PostgreSQL` `LLM tool calling`
 
----
+[**View repository →**](https://github.com/Priyanshu-1477/backend-incident-investigator)
 
-Open to backend and infrastructure internships and collaborations on developer tools.
+<h3><img src="assets/project-automation.svg" alt="Distributed Automation Platform" width="960" /></h3>
+
+**Distributed background task execution** · Ongoing build
+
+An orchestrator–worker architecture with worker registration, heartbeat monitoring, and distributed task assignment. Celery and Redis handle asynchronous execution and retries; PostgreSQL keeps persistent state.
+
+The project helps me understand worker coordination, task state, retries, and failure handling across multiple processes.
+
+`FastAPI` `Celery` `Redis` `PostgreSQL` `Docker`
+
+<h3><img src="assets/project-sql.svg" alt="Text-to-SQL" width="960" /></h3>
+
+**Natural-language database queries** · Exploratory project
+
+Exploring how natural-language questions can become SQL queries. I'm interested in the engineering around the model: schema context, query correctness, and how to evaluate whether the result actually answers the question.
+
+**Current design question:** where to begin with a pretrained model, and when fine-tuning would be justified.
+
+`NLP` `SQL` `LLMs` `Evaluation`
+
+<h3><img src="assets/project-kggen.svg" alt="KGGen News Pilot" width="960" /></h3>
+
+**News extraction and knowledge-graph evaluation** · Research pilot
+
+A news-to-knowledge-graph experiment investigating extraction, clustering, duplicate information, and their implications for question answering.
+
+The pilot corpus contains **16 reviewed articles across three events**. Extraction and evaluation are ongoing.
+
+`Python` `KGGen` `Knowledge graphs` `Deduplication` `QA evaluation`
+
+[**More repositories ↗**](https://github.com/Priyanshu-1477?tab=repositories)
+
+## Technologies
+
+| Area | Technologies |
+| :--- | :--- |
+| Languages | Python · C · C++ · JavaScript · TypeScript |
+| Backend & APIs | FastAPI · Django · Flask · Node.js · Express · REST |
+| State & background work | PostgreSQL · MongoDB · Redis · Celery |
+| Systems & workflow | Linux · Docker · Git · shell scripting |
+| AI, retrieval & vision | BGE-M3 · FAISS · OpenCV · model training & evaluation |
+| Interfaces | React · JavaScript · TypeScript |
+
+## Currently learning
+
+- **Distributed systems:** task ownership, retries, worker health, and failure recovery.
+- **Linux & networking:** processes, sockets, service communication, and what the OS is doing underneath.
+- **Backend infrastructure:** database behavior, caching, concurrency, and observability.
+- **Agentic AI:** tool selection, evidence gathering, and checking whether an action actually helped.
+
+## Get in touch
+
+I'm open to **internships in backend engineering, infrastructure, and developer tools**, as well as collaborations on systems and applied AI projects.
+
+Feel free to reach out about a project, an opportunity, or a shared technical interest.
+
+[Email](mailto:prmahatha@gmail.com) · [LinkedIn](https://www.linkedin.com/in/priyanshu-raj-a5538333b/)
